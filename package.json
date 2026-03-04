@@ -1,0 +1,22 @@
+{
+  "name": "p99",
+  "version": "0.4.0",
+  "author": "IQB - Institut zur Qualitätsentwicklung im Bildungswesen",
+  "license": "CC0-1.0",
+  "description": "Description Testprofil",
+  "scripts": {
+    "validate": "validate-md-profile && validate-md-profile -md"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nanoyan/p99.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nanoyan/p99/issues"
+  },
+  "homepage": "https://github.com/nanoyan/p99#readme",
+  "dependencies": {
+    "@iqb/validate-md-profile": "^0.10.0"
+  }
+}
+
